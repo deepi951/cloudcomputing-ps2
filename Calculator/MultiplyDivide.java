@@ -1,4 +1,5 @@
 package Calculator;
+// Student B - Multiplication and Division Module
 
 public class MultiplyDivide {
 
